@@ -1,0 +1,9 @@
+node_modules/
+client/dist/
+server/.env
+server/keys/
+*.log
+.DS_Store
+.claude/
+server/keys-test/
+server-test.log

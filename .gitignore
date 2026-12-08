@@ -7,3 +7,4 @@ server/keys/
 .claude/
 server/keys-test/
 server-test.log
+.claude

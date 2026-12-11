@@ -1,0 +1,15 @@
+[  1.2s] MarkSure. Every mark, verified. A result lifecycle platform for universities.
+
+[ 10.8s] A student signs in with a seeded demo account.
+
+[ 17.1s] Semester one was processed and published by the rule engine: grades, grace marks and S G P A follow configured ordinance rules.
+
+[ 26.1s] Students can then apply online for scan copies, re-totalling or revaluation. Here, a scan copy is paid for through a simulated gateway.
+
+[ 37.2s] Each grade card is digitally signed, with a Q R code. The public Verify page rechecks its hash and signature.
+
+[ 44.5s] The Controller of Examinations manages each session from scrutiny to publication.
+
+[ 54.8s] Every change goes into a hash-chained audit ledger, and verifying the chain proves nothing was altered.
+
+[ 61.0s] MarkSure. Every mark, verified.

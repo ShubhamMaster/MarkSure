@@ -37,7 +37,7 @@ and `07_figures_tables/results_macros_round3.tex` (remedied code, keys `rThreeâ€
 script; do not edit `parts/ch9_results.tex` directly. The script also renders the paper pages for Annexure A.
 
 ## Blanks to fill in
-The blanks are the same as in Stage I: PRNs, the HoD and Dean names (macros at the top of `report/main.tex`, or type
+The PRNs are filled in (as in Stage I). The blanks are the HoD and Dean names (macros at the top of `report/main.tex`, or type
 over `____________` in Word) and the Member column of the team table (Chapter 6). In Annexure B, add the plagiarism
 percentages.
 
@@ -45,6 +45,6 @@ percentages.
 ```
 python -X utf8 tools/fill_results.py
 cd report && bash build.sh && cd ..
-python -X utf8 ..\..\_tools\report_tex_to_docx.py report MarkSure_Stage-II_Report.docx report\assets\SandipUniversity_emblem.png
+python -X utf8 tools\report_tex_to_docx_marksure.py report MarkSure_Stage-II_Report.docx report\assets\SandipUniversity_emblem.png
 powershell -ExecutionPolicy Bypass -File ..\..\_tools\update_docx_fields.ps1 MarkSure_Stage-II_Report.docx
 ```

@@ -1,0 +1,93 @@
+{
+ "title": "MarkSure: A Configurable University Result-Lifecycle System",
+ "subtitle": "and a measurement study of what it guarantees",
+ "team": "Rohit Dhananjay Girase  PRN: 230105131045\nLokesh Devidas Patil  PRN: 230105131064\nAayush Lotan Gawali  PRN: 230105131081\nVaishnavi Balasaheb Sawale  PRN: 230101431007",
+ "guide": "Prof. Mayur Mahajan\nDepartment of Computer Science and Engineering\nSandip University, Nashik",
+ "domain": "Software Engineering; Information Security;\nEducational Information Systems",
+ "coguide": "Not applicable",
+ "font_pt": 11,
+ "s01": [
+  "MarkSure is a web platform for the whole university result lifecycle: an **ordinance engine** driven by policy data, a **revaluation workflow**, **pre-publication checks**, a **hash-chained audit ledger**, **Ed25519-signed grade cards** and an **early-warning model**. We tested four guarantees against the implementation and report a remedy for each failure."
+ ],
+ "s02": [
+  "- Marks, rules, revaluation and verification sit in separate tools; errors surface only after publication.",
+  "- Passing and grace rules are hard-coded or applied by hand.",
+  "- After revaluation the old grade card stays valid; changes leave no trace.",
+  "- Published systems seldom test what they guarantee."
+ ],
+ "s03": [
+  "**Aim:** a configurable, tamper-evident, tested result system.",
+  "- Ordinance rules as versioned policy data",
+  "- Internal-marks workflow; on-screen evaluation",
+  "- Pre-publication checks; CoE approval with snapshot",
+  "- Online scan copy, re-totalling, revaluation",
+  "- Hash-chained ledger, signed QR grade cards, early warning"
+ ],
+ "s04": [
+  "- Existing systems automate one part: result computation [1], administration or post-release analysis.",
+  "- One fixed grading scheme; no post-result services.",
+  "- Logs need an external anchor [2]; credentials use blockchains [3].",
+  "**Gaps:** fragmented lifecycle, hard-coded rules, no integrity model, late error detection, untested guarantees."
+ ],
+ "s05": [
+  "**Build:** iterative; core first (masters, marks, rule engine, publication), then post-result services, signed documents, analytics.",
+  "**Evaluate** the unchanged code (E1-E6):",
+  "- E1 differential test vs an exact-arithmetic reference",
+  "- E2 injected errors in pre-publication checks",
+  "- E3 insider attacks on grade cards and ledger",
+  "- E4 scale and load; E5 early warning (UCI data)",
+  "- E6 unit, end-to-end and negative tests"
+ ],
+ "s06": [
+  {
+   "img": "assets/architecture_tiers.png",
+   "w_cm": 12.5,
+   "caption": ""
+  }
+ ],
+ "s07": [
+  "- **Client:** React (Vite)",
+  "- **Server:** Node.js, Express, JWT",
+  "- **Database:** PostgreSQL",
+  "- **Integrity:** SHA-256 chain, Ed25519, QR",
+  "- **Evaluation:** Python, scikit-learn, XGBoost",
+  "- About 6.6 KLOC",
+  "- **Tested on:** Node.js 26.1, PostgreSQL 18.4",
+  "- **Data:** synthetic demo university (60 students); UCI datasets"
+ ],
+ "s08": [
+  "- **Engine:** 100.00 % agreement on 120,000 student-semesters.",
+  "- **Checks:** totalling errors caught in 99.7 % of sessions; a 10-point lenient examiner in only 22.7 %.",
+  "- **Tamper evidence:** direct edits of current grade cards detected; key insertion and revaluation rollback were not.",
+  "- **Scale:** 10,000 students processed in 12.3 s.",
+  "- **Early warning:** ROC-AUC 0.860 to 0.974.",
+  "**Limitations:** synthetic data, one machine, proxy datasets.",
+  {
+   "imgs": [
+    "assets/poster_shot_verify.png",
+    "assets/poster_shot_ledger.png"
+   ],
+   "w_cm": 5.9,
+   "caption": ""
+  }
+ ],
+ "s09": [
+  "- **Aug 2026:** topic, literature survey, requirements, design",
+  "- **Sep:** foundation, masters, marks, script coding",
+  "- **Oct:** rule engine, scrutiny, revaluation, signed cards",
+  "- **Nov:** analytics, early warning; code 7 Nov; experiments; paper",
+  "- **Dec:** Stage-I report (6 Dec); Stage II: remedies"
+ ],
+ "s10": [
+  "[1] K. C. Ukaoha and I. F. Amadin, \"Computerized result processing system: A case study of the department of computer science, University of Benin,\" IEEE ICAST, 2014, pp. 1-4.",
+  "[2] R. T. Snodgrass, S. S. Yao, and C. Collberg, \"Tamper detection in audit logs,\" in Proc. 2004 VLDB Conf., 2004, pp. 504-515.",
+  "[3] M. Turkanovic et al., \"EduCTX: A blockchain-based higher education credit platform,\" IEEE Access, vol. 6, pp. 5112-5127, 2018."
+ ],
+ "title_pt": 22,
+ "min_row_twips": 500,
+ "label_pt": 11,
+ "s01_pt": 12,
+ "s05_pt": 12,
+ "s07_pt": 12.5,
+ "s09_pt": 12
+}

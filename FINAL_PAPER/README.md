@@ -1,7 +1,7 @@
 # MarkSure — final documents
 
 Project: **MarkSure — a configurable university result-lifecycle system**
-Team: Rohit Girase, Lokesh Patil, Aayush Gawali, Vaishnavi Sawale · Guide: Prof. Mayur Mahajan
+Team: Rohit Dhananjay Girase, Lokesh Devidas Patil, Aayush Lotan Gawali, Vaishnavi Balasaheb Sawale · Guide: Prof. Mayur Mahajan
 Department of Computer Science and Engineering, Sandip University, Nashik
 
 ```
@@ -59,9 +59,8 @@ This report is in the format of the department's Stage-I template and uses the S
 nine chapters: introduction, literature survey, requirements, planning, design diagrams, project plan,
 implementation, testing with screenshots, and conclusion, followed by the references.
 
-Still to fill in on the title and certificate pages (in Word: type over the `____________`; in LaTeX: the macros at
-the top of `report/main.tex`):
-- each student's **PRN**;
+Names and PRNs are filled in. Still to fill in on the title and certificate pages (in Word: type over the `____________`;
+in LaTeX: the macros at the top of `report/main.tex`):
 - the **Head of Department**'s name;
 - the **Dean/Director**'s name and title;
 - the **Member** column of the team-structure table (Chapter 6).
@@ -105,3 +104,14 @@ python -X utf8 09_submission_package/make_final_package.py
 
 That command rebuilds the Word version of the paper with `09_submission_package/paper_to_docx.py`. To rebuild a
 report or the log book, see the `README_details.md` in its folder.
+
+
+## Poster and demo video (added 11 Dec 2026)
+- `6_Project_Poster/` - `MarkSure_Project_Poster.docx` (editable), `MarkSure_Project_Poster_A3.pdf` (the Sandip University A3 Stage-I poster template, one page) and `MarkSure_Project_Poster_A2.pdf` (the same page scaled to A2 for printing). Fill in the remaining placeholders (signatures, date; names and PRNs are already filled in) in the DOCX and re-export; `README.md` there lists where each fact comes from.
+- `7_Demo_Video/` - `MarkSure_Demo_Video.mp4` (about 1 minute, narrated, recorded by running the project from its source code), the narration text, `make_demo.py` to re-record, screenshots and a `README.md` with what the video shows and does not show.
+
+
+## Phase-I presentation in the "GroupID-Project Presentation" format (added 11 Dec 2026)
+`5_Project_Presentation/MarkSure_Project_Phase-I_Presentation.pptx` (editable, 15 slides with speaker notes on slides 3-14) and `.pdf`. It follows the university's GroupID template
+(title, outline, abstract, problem and objectives, literature review, methodology, architecture, tools, implementation and screenshots, results, challenges,
+future enhancements, conclusion, references, Q&A). The group ID is CSE-A18 and the four names and PRNs are on slide 1; still to fill in: the presentation date (slide 1 and footer). Source and build files: `13_presentation_groupid/`.

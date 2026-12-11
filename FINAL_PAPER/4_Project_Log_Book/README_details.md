@@ -24,7 +24,7 @@ Text without highlight comes from dated records:
 - the git commit on 7 Nov 2026;
 - the project work log (`PROGRESS.md`): 8 Nov, 12 Nov, 6 Dec and 8 Dec 2026.
 
-The guide's remarks, the signatures and the PRNs are left blank, to be written by hand.
+The guide's remarks and the signatures are left blank, to be written by hand. The names and PRNs on the cover are filled in.
 
 Rebuild with `python -X utf8 12_log_book/make_log_book.py`. Rebuilding overwrites any edits made in Word, so edit
 the entries in the script if you want to rebuild.

@@ -11,15 +11,15 @@
 
 | Macro | Currently | Replace with |
 |---|---|---|
-| `\prnRohit`, `\prnLokesh`, `\prnAayush`, `\prnVaishnavi` | blank line | each student's PRN |
+| `\prnRohit`, `\prnLokesh`, `\prnAayush`, `\prnVaishnavi` | filled in (11 Dec 2026: 230105131045, 230105131064, 230105131081, 230101431007) | change only if a PRN is corrected |
 | `\hodname` | blank line | Head of Department's name |
 | `\deanname`, `\deantitle` | blank line, "Dean" | Dean/Director name and exact title |
 | `\degree`, `\branch` | Bachelor of Technology, Computer Science and Engineering | as per your programme |
 | `\school` | School of Engineering and Technology | exact school name if different |
 | `\guidename` | Prof. Mayur Mahajan | guide's exact title/name |
 
-Student names are printed as supplied (first name and surname only); add middle names in `parts/front.tex` if the
-department requires full names. The team-structure table (Chapter 6) has a blank "Member" column so that the team can
+Student names are printed in full as on the official roll list (Rohit Dhananjay Girase, Lokesh Devidas Patil,
+Aayush Lotan Gawali, Vaishnavi Balasaheb Sawale). The team-structure table (Chapter 6) has a blank "Member" column so that the team can
 enter who owned which area.
 
 ## Logo
@@ -45,10 +45,10 @@ and keep the name, or change `\includegraphics{...}` in `parts/front.tex`.
   the department). Title page, certificate, acknowledgement and abstract are native Word paragraphs with the Sandip
   University emblem; the INDEX, List of Figures and List of Tables are Word fields with real page numbers (after
   editing, right-click them and choose *Update Field* → *Update entire table*). Diagrams are high-resolution images
-  rendered from the LaTeX diagrams; tables are editable Word tables. Blanks (PRNs, HoD, Dean, team members) appear as
+  rendered from the LaTeX diagrams; tables are editable Word tables. The PRNs are filled in; the remaining blanks (HoD, Dean, team members) appear as
   `____________`.
 - Regenerate after editing the LaTeX source:
-  `python E:\Reaserch_Paper_work\_tools\report_tex_to_docx.py report MarkSure_Stage-I_Report.docx report\assets\SandipUniversity_emblem.png`
+  `python tools\report_tex_to_docx_marksure.py report MarkSure_Stage-I_Report.docx report\assets\SandipUniversity_emblem.png`
   then `powershell -ExecutionPolicy Bypass -File E:\Reaserch_Paper_work\_tools\update_docx_fields.ps1 MarkSure_Stage-I_Report.docx`
   (uses Microsoft Word to fill the page numbers and writes a `*.word_check.pdf`). Intermediate files are in `docx_build/`.
 - The LaTeX PDF and the Word file have the same content; page numbers differ slightly (63 vs 61 pages) because Word
